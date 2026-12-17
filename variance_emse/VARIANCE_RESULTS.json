@@ -1,0 +1,99 @@
+{
+ "n_rows": 999,
+ "n_scored": 389,
+ "A_score_shares": {
+  "class": 0.7520694771306053,
+  "model": 0.03398803945685981
+ },
+ "A_admission_shares": {
+  "class": 0.47986827550947564,
+  "model": 0.018795676093088173
+ },
+ "A_compile_shares": {
+  "class": 0.3422656556784172,
+  "model": 0.035652703246147575
+ },
+ "A_size_shares": {
+  "class": 0.4812372786535102,
+  "model": 0.10349687569316715
+ },
+ "A_temp_within_gemini_score": {
+  "temp": 0.0053196179288903305
+ },
+ "A_temp_within_gemini_admission": {
+  "temp": 0.02127742410924719
+ },
+ "A_cell_share_score": 0.8199447001752137,
+ "A_within_cell_share_score": 0.1800552998247863,
+ "n_cells_scored": 49,
+ "B_within_cell_sd": {
+  "median": 0.017355589930338332,
+  "q1": 0.0,
+  "q3": 0.04281596043127659,
+  "n": 36
+ },
+ "B_within_cell_cv": {
+  "median": 0.018083466212405058,
+  "q1": 0.0,
+  "q3": 0.0482775346791498,
+  "n": 36
+ },
+ "C_within_cell_jaccard": {
+  "median": 0.981610219845514,
+  "q1": 0.9455490578297596,
+  "q3": 1.0,
+  "n": 36
+ },
+ "C_between_model_jaccard": {
+  "median": 0.9441244923280852,
+  "q1": 0.7979169439799482,
+  "q3": 0.985769982802893,
+  "n": 10
+ },
+ "D_rank_stability": {
+  "spearman": 0.9578947368421052,
+  "n_classes": 19
+ },
+ "E_temperature": {
+  "t0": {
+   "n": 120,
+   "admission_rate": 0.5916666666666667,
+   "compile_rate": 0.875,
+   "score_median": 0.9736842105263158,
+   "n_scored": 71
+  },
+  "t0.7": {
+   "n": 664,
+   "admission_rate": 0.39156626506024095,
+   "compile_rate": 0.7771084337349398,
+   "score_median": 0.9722222222222222,
+   "n_scored": 260
+  }
+ },
+ "per_model": {
+  "Gemini": {
+   "n": 784,
+   "admission_rate": 0.4221938775510204,
+   "compile_rate": 0.7920918367346939,
+   "score_median": 0.9722222222222222,
+   "n_scored": 331,
+   "size_median": 14.0
+  },
+  "GPT-OSS": {
+   "n": 95,
+   "admission_rate": 0.3263157894736842,
+   "compile_rate": 0.7473684210526316,
+   "score_median": 0.9210526315789473,
+   "n_scored": 31,
+   "size_median": 16
+  },
+  "Qwen": {
+   "n": 120,
+   "admission_rate": 0.225,
+   "compile_rate": 0.5416666666666666,
+   "score_median": 1.0,
+   "n_scored": 27,
+   "size_median": 26.0
+  }
+ }
+}
